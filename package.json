@@ -1,0 +1,14 @@
+{
+  "name": "playwright-offline-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline root-cause analysis for Playwright trace archives",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "index": "node --experimental-strip-types src/cli.ts index",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": { "@types/node": "^22.13.0", "typescript": "^5.7.3" }
+}
